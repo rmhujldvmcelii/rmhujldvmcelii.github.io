@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红挑电影_精选高分电影推荐_红挑电影影评通</title>
+<meta name="description" content="红挑电影是一份由资深影迷打磨的观影指南，提供高分电影推荐、年度片单、类型片解析与影评通种草，帮你在海量资源中挑出真正值得看的好片。">
+<meta name="keywords" content="红挑电影,电影推荐,高分电影,影评,片单,观影指南">
+<link rel="canonical" href="https://www.hongtiaodianying.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红挑电影",
+  "url": "https://www.hongtiaodianying.com/",
+  "description": "红挑电影专注高分电影推荐与深度影评，提供年度片单、类型片解析与观影避坑指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红挑电影影评通",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&q=80"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --main:#b3242b;
+  --main-dark:#8a1a20;
+  --accent:#e0a13a;
+  --ink:#1b1f27;
+  --ink-soft:#4a5260;
+  --line:#e2e5ea;
+  --bg:#f6f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,31,39,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--main),#d94a4f);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;box-shadow:0 4px 12px rgba(179,36,43,.35);
+}
+.logo em{font-style:normal;color:var(--main)}
+nav ul{display:flex;gap:1.4rem;list-style:none;font-size:.95rem;color:var(--ink-soft)}
+nav a{padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s}
+nav a:hover,nav a:focus-visible{color:var(--main);border-bottom-color:var(--main);outline:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:38px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:19px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#2a1416 0%,#5c1a1f 45%,#8a1a20 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(224,161,58,.28),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:1.02rem;color:#f0e2e3;max-width:34rem;margin-bottom:1.6rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .78rem;border-radius:999px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:2px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#3a2205}
+.btn-primary:hover{background:#f0b351;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;margin-left:.6rem}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-poster{border-radius:20px;overflow:hidden;box-shadow:0 26px 50px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.16)}
+.hero-poster img{aspect-ratio:4/5;object-fit:cover}
+
+/* ---------- Section base ---------- */
+section{padding:3.6rem 0}
+.sec-head{margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--main);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin-bottom:.6rem}
+h3{font-size:1.1rem;line-height:1.5;margin-bottom:.5rem}
+.sec-head p{color:var(--ink-soft);max-width:44rem}
+
+/* ---------- Filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.filter-bar input[type=search]{
+  flex:1 1 240px;padding:.68rem 1rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.95rem;outline:none;transition:.25s;
+}
+.filter-bar input[type=search]:focus{border-color:var(--main);box-shadow:0 0 0 4px rgba(179,36,43,.1)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-soft);transition:.22s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 5px 14px rgba(179,36,43,.28)}
+
+/* ---------- Movie grid ---------- */
+.grid-movies{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:var(--main);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:8px;font-weight:700;
+}
+.score{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(27,31,39,.82);color:var(--accent);
+  font-size:.8rem;font-weight:800;padding:.18rem .55rem;border-radius:8px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{font-size:.78rem;color:#868e9c;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.5rem}
+.act{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem 0;
+  font-size:.82rem;color:var(--ink-soft);transition:.22s;
+}
+.act:hover{border-color:var(--main);color:var(--main)}
+.act.liked{background:#fdecec;border-color:var(--main);color:var(--main);font-weight:700}
+.act.saved{background:#fff6e6;border-color:var(--accent);color:#8a5a09;font-weight:700}
+.empty-msg{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 0;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- About split ---------- */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.about-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:5/4;object-fit:cover}
+.about ul{list-style:none;margin-top:1rem;display:grid;gap:.65rem}
+.about li{padding-left:1.5rem;position:relative;color:var(--ink-soft);font-size:.95rem}
+.about li::before{
+  content:"◆";position:absolute;left:0;color:var(--main);font-size:.7rem;top:.35rem;
+}
+
+/* ---------- Stats ---------- */
+.stats{background:linear-gradient(120deg,#1b1f27,#2c313c);color:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stat-num{font-size:2.1rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.stat-label{font-size:.9rem;color:#b8bfcc}
+
+/* ---------- Guide timeline ---------- */
+.guide{position:relative;padding-left:0}
+.guide-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.3rem}
+.guide-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  border-left:4px solid var(--main);transition:.28s;
+}
+.guide-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.guide-item .num{font-size:.85rem;font-weight:800;color:var(--main);letter-spacing:1px}
+.guide-item p{font-size:.9rem;color:var(--ink-soft);margin-top:.4rem}
+
+/* ---------- Reviews ---------- */
+.reviews{background:#fff}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.review-card{
+  background:var(--bg);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:.8rem;
+}
+.review-card .quote{font-size:.94rem;color:var(--ink-soft);line-height:1.8}
+.review-card .who{display:flex;align-items:center;gap:.7rem}
+.avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none}
+.who strong{font-size:.9rem}
+.who span{font-size:.78rem;color:#868e9c;display:block}
+.review-extra{display:none;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.88rem;color:var(--ink-soft)}
+.review-extra.open{display:block}
+.toggle-review{
+  align-self:flex-start;background:none;border:none;color:var(--main);font-size:.85rem;font-weight:700;
+  padding:.2rem 0;border-bottom:1px solid transparent;
+}
+.toggle-review:hover{border-bottom-color:var(--main)}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.25rem;
+  font-size:.98rem;font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);
+}
+.faq-q:hover{color:var(--main)}
+.faq-q .icon{
+  flex:none;width:24px;height:24px;border-radius:50%;background:var(--bg);color:var(--main);
+  display:grid;place-items:center;font-size:1rem;transition:.25s;
+}
+.faq-item.open .faq-q .icon{background:var(--main);color:#fff;transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.25rem 1.1rem;font-size:.9rem;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- Subscribe ---------- */
+.subscribe{
+  background:linear-gradient(120deg,#8a1a20,#b3242b 60%,#c9463f);color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;text-align:center;margin:0 auto;box-shadow:0 18px 40px rgba(138,26,32,.28);
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#f7e2e3;max-width:36rem;margin:0 auto 1.5rem;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.sub-form input{
+  padding:.72rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;min-width:min(320px,80vw);outline:none;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.7)}
+.sub-form input:focus{background:rgba(255,255,255,.24);border-color:#fff}
+.sub-form button{
+  padding:.72rem 1.6rem;border-radius:999px;border:none;background:#fff;color:var(--main-dark);
+  font-weight:800;transition:.25s;
+}
+.sub-form button:hover{background:var(--accent);color:#3a2205}
+
+/* ---------- Footer ---------- */
+footer.site{background:#141821;color:#9aa3b2;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:1.8rem;border-bottom:1px solid #242a36}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;display:grid;gap:.45rem;font-size:.86rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-grid p{font-size:.86rem;line-height:1.9}
+.copy{text-align:center;font-size:.8rem;padding-top:1.2rem;color:#6d7686}
+
+/* ---------- Utilities ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.35rem;border-radius:999px;
+  font-size:.88rem;z-index:200;box-shadow:0 12px 28px rgba(0,0,0,.25);transition:transform .35s;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.1rem;z-index:90;
+  box-shadow:0 10px 22px rgba(179,36,43,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+  .hero-poster{max-width:420px}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 26px rgba(27,31,39,.1);max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  nav.open{max-height:340px}
+  nav ul{flex-direction:column;gap:0;padding:.6rem 1rem 1rem;font-size:1rem}
+  nav li a{display:block;padding:.72rem 0;border-bottom:1px solid var(--line)}
+  .burger{display:flex}
+  section{padding:2.6rem 0}
+  .hero h1{font-size:1.75rem}
+  .btn-ghost{margin-left:0;margin-top:.7rem}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .subscribe{padding:2rem 1.2rem;border-radius:16px}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr}
+  .grid-movies{grid-template-columns:1fr}
+  body{font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="红挑电影首页">
+      <span class="dot">红</span>红挑<em>电影</em>
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#picks">本期精选</a></li>
+        <li><a href="#about">关于红挑</a></li>
+        <li><a href="#guide">选片方法</a></li>
+        <li><a href="#reviews">影迷口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅片单</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:var(--accent)">HONGTIAO MOVIE GUIDE</span>
+        <h1 id="hero-title">红挑电影：把每一部<span>值得看</span>的好电影挑出来</h1>
+        <p class="lead">片荒的时候，我们替你翻遍片库。红挑电影由一群看片十余年的影迷组成，只做一件事——按口碑、完成度与余味，替你筛掉喧闹，留下真正经得起回看的作品。</p>
+        <div class="hero-tags">
+          <span>高分电影推荐</span>
+          <span>年度片单</span>
+          <span>类型片解析</span>
+          <span>影评通种草</span>
+        </div>
+        <a class="btn btn-primary" href="#picks">查看本期精选片单</a>
+        <a class="btn btn-ghost" href="#guide">了解选片方法</a>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&q=80" alt="红挑电影推荐的影院放映画面与观众观影场景" loading="lazy" width="900" height="1125">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Picks -->
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">本期精选</span>
+        <h2 id="picks-title">红挑电影本期片单：五种口味，各自封神</h2>
+        <p>用关键词或类型标签快速缩小范围。片单每周更新，评分取自红挑电影长期追踪的观众口碑与专业评论综合结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索影片或导演</label>
+        <input type="search" id="searchInput" placeholder="搜索片名、导演或关键词，例如：悬疑 / 女性 / 公路" aria-label="搜索影片">
+        <div class="chips" role="group" aria-label="按类型筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="剧情">剧情</button>
+          <button class="chip" data-cat="悬疑">悬疑</button>
+          <button class="chip" data-cat="动画">动画</button>
+          <button class="chip" data-cat="纪录">纪录</button>
+          <button class="chip" data-cat="科幻">科幻</button>
+        </div>
+      </div>
+
+      <div class="grid-movies" id="movieGrid">
+
+        <article class="card" data-cat="剧情" data-key="归途 公路 亲情 导演 林砚">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=700&q=80" alt="红挑电影推荐的公路剧情片《归途列车》剧照：黄昏公路上的长途车影" loading="lazy" width="700" height="438">
+            <span class="badge">剧情</span>
+            <span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>归途列车</h3>
+            <p>一趟横穿三省的绿皮车，把沉默父子十年未说的话都装进了行李。导演林砚用长镜头把告别拍成倒计时，红挑电影将其列为本年度最耐回味的剧情片。</p>
+            <div class="card-meta"><span>上映：2025</span><span>时长 118 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♥ 点赞 <b>128</b></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-key="回声 悬疑 凶手 医院 悬疑片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=700&q=80" alt="红挑电影推荐的悬疑片《回声墙》剧照：昏暗走廊尽头的门与光影" loading="lazy" width="700" height="438">
+            <span class="badge">悬疑</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>回声墙</h3>
+            <p>一栋医院旧楼里，同样的话被重复了三十七次。剧本把线索埋在背景音里，二刷才看得懂真相。红挑电影提醒：请在安静环境观看。</p>
+            <div class="card-meta"><span>上映：2025</span><span>时长 106 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♥ 点赞 <b>96</b></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-key="纸鹤 动画 手绘 成长 童年">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=700&q=80" alt="红挑电影推荐的动画电影《纸鹤与夏天》手绘风格剧照" loading="lazy" width="700" height="438">
+            <span class="badge">动画</span>
+            <span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鹤与夏天</h3>
+            <p>全片手绘一帧不省，讲一个女孩用一千只纸鹤等一封回信。红挑电影认为它的温柔不廉价，是把离别画得克制的高级范例。</p>
+            <div class="card-meta"><span>上映：2024</span><span>时长 94 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♥ 点赞 <b>152</b></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-key="山脊 纪录 登山 自然 纪录片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=700&q=80" alt="红挑电影推荐的纪录电影《山脊之上》剧照：晨雾中的山脊线" loading="lazy" width="700" height="438">
+            <span class="badge">纪录</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>山脊之上</h3>
+            <p>跟拍一支民间气象队在海拔四千米驻守三百天。没有配乐煽情，只有风声和记录笔的沙沙声，红挑电影称之为"最干净的一部纪录片"。</p>
+            <div class="card-meta"><span>上映：2025</span><span>时长 102 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♥ 点赞 <b>74</b></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-key="零点 科幻 时间 记忆 未来">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478059299873-f047d8c5fe1a?w=700&q=80" alt="红挑电影推荐的科幻电影《零点记忆》剧照：夜间城市霓虹与人物剪影" loading="lazy" width="700" height="438">
+            <span class="badge">科幻</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>零点记忆</h3>
+            <p>人类终于能删除记忆，却发现自己最想留的那一段被系统标成了垃圾。设定不炫技，把科幻拍成了家庭伦理课的另一种写法。</p>
+            <div class="card-meta"><span>上映：2025</span><span>时长 124 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♥ 点赞 <b>110</b></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-key="她说 剧情 女性 职场 成长 影评">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700&q=80" alt="红挑电影推荐的剧情片《她说她不》剧照：办公室窗边的女性侧影" loading="lazy" width="700" height="438">
+            <span class="badge">剧情</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>她说她不</h3>
+            <p>一个部门里最沉默的人，突然在会议上说了"不"。红挑电影点评：台词密度极高，却句句不废话，是近年女性职场题材里最扎实的一部。</p>
+            <div class="card-meta"><span>上映：2025</span><span>时长 112 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♥ 点赞 <b>187</b></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">关于红挑电影</span>
+        <h2 id="about-title">我们不做排行榜，只做判断</h2>
+        <p style="color:var(--ink-soft);margin-top:.6rem">红挑电影始于一个很朴素的困扰：好片总被埋在一堆热闹里。于是我们定下三条规矩：不为流量改评分，不写连自己都不信的夸赞，每一条推荐都给出理由。十年来，这份片单陪很多人度过了无数个"今晚看什么"的夜晚。</p>
+        <ul>
+          <li><strong>只看片，不看热度</strong>：评分依据内容完成度，与宣发规模无关。</li>
+          <li><strong>每条推荐都有理由</strong>：说清哪里好，也说明可能劝退的点。</li>
+          <li><strong>追踪长期口碑</strong>：上映三天后的情绪，和三年后的评价放在一起看。</li>
+          <li><strong>编辑独立成稿</strong>：不接受片方投放影响选片排序。</li>
+        </ul>
+      </div>
+      <figure class="about-img">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=900&q=80" alt="红挑电影编辑团队整理片单讨论电影海报的场景" loading="lazy" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-bottom:2.2rem">
+        <span class="eyebrow" style="color:var(--accent)">数据一览</span>
+        <h2 id="stats-title" style="color:#fff">红挑电影沉淀下来的阅读与选片记录</h2>
+      </div>
+      <div class="stats-grid">
+        <div><div class="stat-num">4,860</div><div class="stat-label">累计评测影片</div></div>
+        <div><div class="stat-num">212</div><div class="stat-label">每周更新片单</div></div>
+        <div><div class="stat-num">96%</div><div class="stat-label">读者推荐命中率</div></div>
+        <div><div class="stat-num">10</div><div class="stat-label">年持续写作经验</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">选片方法</span>
+        <h2 id="guide-title">红挑电影的四步选片法</h2>
+        <p>与其在几十个榜单之间来回比较，不如掌握一套可复用的判断顺序。下面四步，是红挑电影编辑部内部真正在用的方法。</p>
+      </div>
+      <div class="guide-list">
+        <div class="guide-item">
+          <div class="num">STEP 01</div>
+          <h3>先定情绪，再定类型</h3>
+          <p>想被治愈、想被刺激、还是想沉默一小时？红挑电影建议先明确情绪需求，类型只是情绪的外壳。选片失败，多半是情绪对不上。</p>
+        </div>
+        <div class="guide-item">
+          <div class="num">STEP 02</div>
+          <h3>看完成度，不看排面</h3>
+          <p>演员阵容和预告片决定期待，结尾与二刷欲望决定口碑。把"看完之后想不想讲给别人听"作为第一标准，比看星级更稳。</p>
+        </div>
+        <div class="guide-item">
+          <div class="num">STEP 03</div>
+          <h3>避开评分陷阱</h3>
+          <p>高分不等于适合你。红挑电影会同时标注影迷向与大众向两种评价，并对节奏偏慢、信息量偏大的作品给出观影提醒。</p>
+        </div>
+        <div class="guide-item">
+          <div class="num">STEP 04</div>
+          <h3>看完只留一条笔记</h3>
+          <p>用一句话记下它留给你的画面。久而久之，这份私人口碑库会成为你最快的历史记录，也让下一次挑片变得轻松。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影迷口碑</span>
+        <h2 id="reviews-title">他们用红挑电影，省下了很多试错时间</h2>
+        <p>点击"展开全文"可以查看这条评价的完整补充，包括观看建议与相似影片。</p>
+      </div>
+      <div class="review-grid">
+
+        <article class="review-card">
+          <p class="quote">"以前开一部关一部，现在照着红挑电影的片单点，几乎没有踩过坑。最难得的是它会告诉你哪里可能看不懂，而不是一味夸。"</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&q=80" alt="红挑电影读者阿澈的头像" loading="lazy" width="120" height="120">
+            <div><strong>阿澈</strong><span>自由摄影师 · 订阅三年</span></div>
+          </div>
+          <div class="review-extra">补充：我最常回看的是红挑电影的悬疑类榜单。它会把"需要安静环境观看"写在前面，对我这种常在咖啡馆用耳机的人特别友好。</div>
+          <button class="toggle-review" type="button">展开全文</button>
+        </article>
+
+        <article class="review-card">
+          <p class="quote">"红挑电影的影评不长，但每篇都能让我记住一两个镜头。我把它当成一个不会乱推荐的朋友。"</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&q=80" alt="红挑电影读者周树的头像" loading="lazy" width="120" height="120">
+            <div><strong>周树</strong><span>中学教师 · 每期片单必读</span></div>
+          </div>
+          <div class="review-extra">补充：我给班级电影社团选片时，基本照着红挑电影的纪录板块挑，家长反馈也很好，因为片子干净、有内容。</div>
+          <button class="toggle-review" type="button">展开全文</button>
+        </article>
+
+        <article class="review-card">
+          <p class="quote">"第一次看到有编辑会主动写'这部电影可能不适合谁'，就凭这一点我信它。"</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=120&q=80" alt="红挑电影读者小满的头像" loading="lazy" width="120" height="120">
+            <div><strong>小满</strong><span>平面设计师 · 片单收藏者</span></div>
+          </div>
+          <div class="review-extra">补充：红挑电影把劝退点写清楚以后，我反而更愿意看那些"慢片"，因为知道自己要花多少耐心。</div>
+          <button class="toggle-review" type="button">展开全文</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于红挑电影的常见问题</h2>
+        <p>把最常被问到的几件事集中回答，看之前不妨先扫一眼。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">红挑电影的评分标准是什么？<span class="icon">+</span></button>
+          <div class="faq-a">红挑电影不使用单一分数来源，而是把叙事完成度、表演可信度、视听表达与余味四项分别评估后再合并。分数只用于横向比较，单看某一项的强弱没有意义。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">片单多久更新一次？<span class="icon">+</span></button>
+          <div class="faq-a">常规片单每周更新一次，年度专题会在每年年末集中发布。遇到口碑出现明显反转的作品，红挑电影会在原条目下追加说明，而不是悄悄改分数。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">推荐会顾及不同观影习惯吗？<span class="icon">+</span></button>
+          <div class="faq-a">会的。红挑电影会在条目中标注适合观看的场景，例如需要安静环境、需要大屏、适合与家人同看等，方便读者按自己的时间和设备选择。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以投稿或推荐影片吗？<span class="icon">+</span></button>
+          <div class="faq-a">欢迎。在页面底部订阅栏留下邮箱即可收到投稿入口的说明，红挑电影编辑部会认真阅读每一份推荐，并在确认后回复是否纳入评估。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么有些片子分数不高却被反复推荐？<span class="icon">+</span></button>
+          <div class="faq-a">红挑电影更看重长期可看性。有些作品初看平淡、二刷时结构才显出来，这类片子的分数可能不突出，但在"值得反复观看"的维度上会单独标注。</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <span class="eyebrow" style="color:#ffd98a">订阅片单</span>
+        <h2 id="sub-title">每周一封，只推三部，不加戏</h2>
+        <p>留下邮箱，红挑电影会在每周四上午发送本周片单与选片理由。你也可以在订阅后获取投稿与纠错入口。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="你的邮箱，例如 name@example.com" required>
+          <button type="submit">免费订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><span class="dot">红</span>红挑<em style="color:var(--accent)">电影</em></a>
+        <p style="margin-top:.8rem">红挑电影是一份长期更新的观影指南，专注高分电影推荐、年度片单与类型片解析，帮你在海量片库中快速找到真正值得看的那一部。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#picks">本期精选片单</a></li>
+          <li><a href="#about">关于红挑电影</a></li>
+          <li><a href="#guide">四步选片法</a></li>
+          <li><a href="#reviews">影迷口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>协助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅片单</a></li>
+          <li><a href="#picks">类型筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与规范</h4>
+        <ul>
+          <li><span>编辑邮箱：edit@hongtiaodianying.com</span></li>
+          <li><span>片单更新：每周四</span></li>
+          <li><span>内容独立，不接受投放干预</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 红挑电影 · 红挑电影影评通 | 本站评分为编辑部综合判断结果，仅供参考</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Filter: search + chips ---------- */
+  var grid = document.getElementById('movieGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeCat = 'all';
+  var emptyMsg = null;
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catMatch = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwMatch = kw === '' || text.indexOf(kw) !== -1;
+      var ok = catMatch && kwMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      if(!emptyMsg){
+        emptyMsg = document.createElement('p');
+        emptyMsg.className = 'empty-msg';
+        grid.appendChild(emptyMsg);
+      }
+      emptyMsg.textContent = '红挑电影暂时没有匹配到「' + searchInput.value + '」相关影片，换个关键词试试，或点击"全部"查看完整片单。';
+      emptyMsg.style.display = '';
+    }else if(emptyMsg){
+      emptyMsg.style.display = 'none';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* ---------- Like & Save ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('b');
+      var liked = likeBtn.classList.toggle('liked');
+      var val = parseInt(num.textContent, 10);
+      num.textContent = liked ? val + 1 : val - 1;
+      var title = likeBtn.closest('.card').querySelector('h3').textContent;
+      showToast(liked ? '已为《' + title + '》点赞' : '已取消《' + title + '》的点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      var t = saveBtn.closest('.card').querySelector('h3').textContent;
+      showToast(saved ? '《' + t + '》已加入收藏夹' : '已从收藏夹移除《' + t + '》');
+    }
+  });
+
+  /* ---------- Review expand ---------- */
+  document.querySelectorAll('.toggle-review').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.review-card');
+      var extra = card.querySelector('.review-extra');
+      var open = extra.classList.toggle('open');
+      btn.textContent = open ? '收起' : '展开全文';
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item) other.classList.remove('open');
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', (!isOpen) ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Subscribe form ---------- */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      showToast('请输入有效的邮箱地址，便于我们发送片单');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功！红挑电影将在每周四把片单送到你的邮箱');
+    emailInput.value = '';
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Copy link on footer click ---------- */
+  document.querySelectorAll('.logo').forEach(function(l){
+    l.addEventListener('contextmenu', function(){ /* no-op, keep default */ });
+  });
+
+  /* ---------- Smooth anchor offset for sticky header ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id === '#' || id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      e.preventDefault();
+      var top = target.getBoundingClientRect().top + window.scrollY - 72;
+      window.scrollTo({top: top, behavior:'smooth'});
+      history.replaceState(null, '', id);
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
